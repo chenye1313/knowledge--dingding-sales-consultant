@@ -1,164 +1,29 @@
 [
   {
-    "target": "SalesOverview.md",
-    "operation_id": "readSalesOverview",
-    "use_existing_file": false,
-    "source": "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_目录.md",
-    "copied": true
-  },
-  {
-    "target": "SalesPrinciples.md",
-    "operation_id": "readSalesPrinciples",
-    "use_existing_file": false,
-    "source": "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第1章_销售不是推涂料_而是帮客户判断风险.md",
-    "copied": true
-  },
-  {
-    "target": "CustomerCommunicationPaths.md",
-    "operation_id": "readCustomerCommunicationPaths",
-    "use_existing_file": false,
-    "source": "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第2章_不同客户身份的沟通路径.md",
-    "copied": true
-  },
-  {
-    "target": "ObjectionHandling.md",
-    "operation_id": "readObjectionHandling",
-    "use_existing_file": false,
-    "source": "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第3章_高频异议处理.md",
-    "copied": true
-  },
-  {
-    "target": "PhotoToNextAction.md",
-    "operation_id": "readPhotoToNextAction",
-    "use_existing_file": false,
-    "source": "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第4章_从客户照片到下一步行动.md",
-    "copied": true
-  },
-  {
-    "target": "CaseEvidenceForSales.md",
-    "operation_id": "readCaseEvidenceForSales",
-    "use_existing_file": false,
-    "source": "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第5章_销售可引用的案例证据.md",
-    "copied": true
-  },
-  {
-    "target": "SalesBriefingFollowup.md",
-    "operation_id": "readSalesBriefingFollowup",
-    "use_existing_file": false,
-    "source": "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第6章_销售简报结构与跟进节奏.md",
-    "copied": true
-  },
-  {
-    "target": "HumanHandoffBoundaries.md",
-    "operation_id": "readHumanHandoffBoundaries",
-    "use_existing_file": false,
-    "source": "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第7章_转人工与现场评估边界话术.md",
-    "copied": true
-  },
-  {
-    "target": "AgentProtocolTests.md",
-    "operation_id": "readAgentProtocolTests",
-    "use_existing_file": false,
-    "source": "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第8章_销售顾问智能体协议与测试题库.md",
-    "copied": true
-  },
-  {
-    "target": "SalesScenarioQA.md",
-    "operation_id": "readSalesScenarioQA",
-    "use_existing_file": false,
-    "source": "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第9章_销售场景QA全量表.md",
-    "copied": true
-  },
-  {
-    "target": "FullBookIndex.md",
-    "operation_id": "readFullBookIndex",
-    "use_existing_file": false,
-    "source": "output/知识工程总书_分编整合版_v0.1/00_总索引.md",
-    "copied": true
-  },
-  {
-    "target": "FullVolume00KnowledgeGovernance.md",
-    "operation_id": "readFullKnowledgeGovernance",
-    "use_existing_file": false,
-    "source": "output/知识工程总书_分编整合版_v0.1/01_正式稿_第0编_知识工程使用说明.md",
-    "copied": true
-  },
-  {
-    "target": "FullVolume01BrandFoundation.md",
-    "operation_id": "readFullBrandFoundation",
-    "use_existing_file": false,
-    "source": "output/知识工程总书_分编整合版_v0.1/02_正式稿_第1编_品牌原点与创始人故事.md",
-    "copied": true
-  },
-  {
-    "target": "FullVolume02CustomerMaintenance.md",
-    "operation_id": "readFullCustomerMaintenance",
-    "use_existing_file": false,
-    "source": "output/知识工程总书_分编整合版_v0.1/03_正式稿_第2编_客户作品状态与维护认知.md",
-    "copied": true
-  },
-  {
-    "target": "FullVolume03ProductTechnical.md",
-    "operation_id": "readFullProductTechnical",
-    "use_existing_file": false,
-    "source": "output/知识工程总书_分编整合版_v0.1/04_正式稿_第3编_产品技术与材质应用.md",
-    "copied": true
-  },
-  {
-    "target": "FullVolume04CaseTrustAssets.md",
-    "operation_id": "readFullCaseTrustAssets",
-    "use_existing_file": false,
-    "source": "output/知识工程总书_分编整合版_v0.1/05_正式稿_第4编_案例与信任资产.md",
-    "copied": true
-  },
-  {
-    "target": "FullVolume05ContentMatrix.md",
-    "operation_id": "readFullContentMatrix",
-    "use_existing_file": false,
-    "source": "output/知识工程总书_分编整合版_v0.1/06_正式稿_第5编_内容矩阵与科普表达.md",
-    "copied": true
-  },
-  {
-    "target": "FullVolume06SalesConsultant.md",
-    "operation_id": "readFullSalesConsultant",
-    "use_existing_file": false,
-    "source": "output/知识工程总书_分编整合版_v0.1/07_正式稿_第6编_销售顾问与异议处理.md",
-    "copied": true
-  },
-  {
-    "target": "FullVolume07AgentMappingTests.md",
-    "operation_id": "readFullAgentMappingTests",
-    "use_existing_file": false,
-    "source": "output/知识工程总书_分编整合版_v0.1/08_正式稿_第7编_Agent映射与测试题库.md",
-    "copied": true
-  },
-  {
-    "target": "FullEvidenceIndexes.md",
-    "operation_id": "readFullEvidenceIndexes",
+    "target": "SalesAdvisorCore.md",
+    "operation_id": "readSalesAdvisorCore",
     "use_existing_file": false,
     "sources": [
-      "output/知识工程总书_分编整合版_v0.1/90_辅助_项目管理_整合.md",
-      "output/知识工程总书_分编整合版_v0.1/91_辅助_内部索引与依据_整合.md"
+      "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_目录.md",
+      "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第1章_销售不是推涂料_而是帮客户判断风险.md",
+      "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第2章_不同客户身份的沟通路径.md",
+      "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第3章_高频异议处理.md",
+      "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第4章_从客户照片到下一步行动.md",
+      "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第5章_销售可引用的案例证据.md",
+      "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第6章_销售简报结构与跟进节奏.md",
+      "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第7章_转人工与现场评估边界话术.md",
+      "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第8章_销售顾问智能体协议与测试题库.md",
+      "07_知识工程与成书内容/06_销售顾问与异议处理/第6编_第9章_销售场景QA全量表.md"
     ],
     "copied": true
   },
   {
-    "target": "RawCustomizationBlueprintSources.md",
-    "operation_id": "readRawCustomizationBlueprintSources",
+    "target": "BrandCustomerContext.md",
+    "operation_id": "readBrandCustomerContext",
     "use_existing_file": false,
     "sources": [
-      "01_定制沟通与智能体蓝图/01-23 李美华老师 定制沟通2.0.md",
-      "01_定制沟通与智能体蓝图/03-04 李美华老师 3.0.md",
-      "01_定制沟通与智能体蓝图/鼎鼎_解决方案智能体1.0_全景施工图.md",
-      ".codex/tasks/资料分类-20260508/extracted_text/李美华定制沟通笔记.png.txt"
-    ],
-    "copied": true
-  },
-  {
-    "target": "RawFounderStorySources.md",
-    "operation_id": "readRawFounderStorySources",
-    "use_existing_file": false,
-    "sources": [
+      "output/知识工程总书_分编整合版_v0.1/02_正式稿_第1编_品牌原点与创始人故事.md",
+      "output/知识工程总书_分编整合版_v0.1/03_正式稿_第2编_客户作品状态与维护认知.md",
       "02_创始人访谈与品牌故事/03.06藝術鍍膜的初心Sally.md",
       ".codex/tasks/资料分类-20260508/extracted_text/03.24Sally@生平訪談大師(1).docx.txt",
       ".codex/tasks/资料分类-20260508/extracted_text/05.04總結一個誠信的Sally(1).textClipping.txt"
@@ -166,22 +31,11 @@
     "copied": true
   },
   {
-    "target": "RawBusinessSalesSources.md",
-    "operation_id": "readRawBusinessSalesSources",
+    "target": "ProductTechnicalContext.md",
+    "operation_id": "readProductTechnicalContext",
     "use_existing_file": false,
     "sources": [
-      "03_业务访谈与成交方法/02.09特戰營90天.md",
-      ".codex/tasks/资料分类-20260508/extracted_text/03月08日 李憲國录音(1).docx.txt",
-      ".codex/tasks/资料分类-20260508/extracted_text/0324李憲國藝術鍍膜訪談-1 13_11 录音(1).docx.txt",
-      ".codex/tasks/资料分类-20260508/extracted_text/03月24日 0324李憲國藝術鍍膜訪談-2 16_57 录音(1).docx.txt"
-    ],
-    "copied": true
-  },
-  {
-    "target": "RawProductTechnicalSources.md",
-    "operation_id": "readRawProductTechnicalSources",
-    "use_existing_file": false,
-    "sources": [
+      "output/知识工程总书_分编整合版_v0.1/04_正式稿_第3编_产品技术与材质应用.md",
       "04_产品技术资料_艺术镀膜防护墙/2F7460200E7852DAE0DE4E2E93C076205016D031_藝術鍍膜材質用量介紹-20260305.md",
       "04_产品技术资料_艺术镀膜防护墙/6B87BD0200D894FEF8732C3D093984F124864BAA_CN藝術鍍膜維護施工流程+QA.md",
       "04_产品技术资料_艺术镀膜防护墙/869E7C6A636F1BCBD7AF3AF91EB79712C7853B0B_CN藝術鍍膜一條龍服務範圍-20240531.md",
@@ -200,14 +54,53 @@
     "copied": true
   },
   {
-    "target": "RawCaseEnvironmentSources.md",
-    "operation_id": "readRawCaseEnvironmentSources",
+    "target": "CaseEnvironmentContext.md",
+    "operation_id": "readCaseEnvironmentContext",
     "use_existing_file": false,
     "sources": [
+      "output/知识工程总书_分编整合版_v0.1/05_正式稿_第4编_案例与信任资产.md",
       ".codex/tasks/资料分类-20260508/extracted_text/公共藝術維護件數.xlsx.txt",
       ".codex/tasks/资料分类-20260508/extracted_text/CN（产品简称）建築維護件數.xlsx.txt",
       ".codex/tasks/资料分类-20260508/extracted_text/台灣地區氣候分類統計.docx.txt",
       ".codex/tasks/资料分类-20260508/extracted_text/藝術老師名單.xlsx.txt"
+    ],
+    "copied": true
+  },
+  {
+    "target": "ContentBriefingContext.md",
+    "operation_id": "readContentBriefingContext",
+    "use_existing_file": false,
+    "sources": [
+      "output/知识工程总书_分编整合版_v0.1/06_正式稿_第5编_内容矩阵与科普表达.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "AgentEvidenceGovernance.md",
+    "operation_id": "readAgentEvidenceGovernance",
+    "use_existing_file": false,
+    "sources": [
+      "output/知识工程总书_分编整合版_v0.1/00_总索引.md",
+      "output/知识工程总书_分编整合版_v0.1/01_正式稿_第0编_知识工程使用说明.md",
+      "output/知识工程总书_分编整合版_v0.1/08_正式稿_第7编_Agent映射与测试题库.md",
+      "output/知识工程总书_分编整合版_v0.1/90_辅助_项目管理_整合.md",
+      "output/知识工程总书_分编整合版_v0.1/91_辅助_内部索引与依据_整合.md"
+    ],
+    "copied": true
+  },
+  {
+    "target": "RawClientBusinessSources.md",
+    "operation_id": "readRawClientBusinessSources",
+    "use_existing_file": false,
+    "sources": [
+      "01_定制沟通与智能体蓝图/01-23 李美华老师 定制沟通2.0.md",
+      "01_定制沟通与智能体蓝图/03-04 李美华老师 3.0.md",
+      "01_定制沟通与智能体蓝图/鼎鼎_解决方案智能体1.0_全景施工图.md",
+      ".codex/tasks/资料分类-20260508/extracted_text/李美华定制沟通笔记.png.txt",
+      "03_业务访谈与成交方法/02.09特戰營90天.md",
+      ".codex/tasks/资料分类-20260508/extracted_text/03月08日 李憲國录音(1).docx.txt",
+      ".codex/tasks/资料分类-20260508/extracted_text/0324李憲國藝術鍍膜訪談-1 13_11 录音(1).docx.txt",
+      ".codex/tasks/资料分类-20260508/extracted_text/03月24日 0324李憲國藝術鍍膜訪談-2 16_57 录音(1).docx.txt"
     ],
     "copied": true
   }
